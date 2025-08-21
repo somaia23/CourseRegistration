@@ -1,0 +1,4 @@
+CourseID,PrerequisiteID,Type
+9,8,prerequisite
+10,8,prerequisite
+10,9,prerequisite
